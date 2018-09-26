@@ -1,0 +1,65 @@
+## App name
+
+logo
+
+## Team 
+
+List of team members, emails and pictures
+
+## Short description of the app
+
+## Idea Proposal
+
+## Calendar
+
+[The calendar for the project is here.]()
+
+## Product Backlog
+
+## Architecture & Design
+
+## Content of the App
+
+## Sprint 1 
+
+Spring 1 Goal
+
+Scrums
+
+Sprint 1 Demo - video, screenshots and apk
+
+Sprint 1 Retrospective
+
+## Sprint 2 
+
+Sprint 2 Goal
+
+Scrums
+
+Sprint 2 Demo - video, screenshots and apk
+
+Sprint 2 Retrospective
+
+## Sprint 3 
+
+Spring 3 Goal
+
+Scrums
+
+Sprint 3 Demo - video, screenshots and apk
+
+Sprint 3 Retrospective
+
+## Testing by other teams
+
+[Link to Issues section](https://github.com/paceuniversity/CS3892018team4/issues)
+
+## Process Reflection
+
+## Communications Tools
+
+## Tools
+
+## Final Presentation
+
+## Final Video
