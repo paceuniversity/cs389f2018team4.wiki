@@ -26,17 +26,17 @@ App that allows you to look for tutors within a certain area(near you).
 ## Architecture & Design
 
 ## Content of the App
-Log In
-Sign Up 
-Search
-Profile
+Log In,
+Sign Up, 
+Search,
+Profile,
 
 
 ## Sprint 1 
 
-Spring 1 Goal
+Spring 1 Goal: Description/Layout of Activities
 
-Scrums
+Scrums: Activity Log 
 
 Sprint 1 Demo - video, screenshots and apk
 
@@ -44,9 +44,9 @@ Sprint 1 Retrospective
 
 ## Sprint 2 
 
-Sprint 2 Goal
+Sprint 2 Goal : Log In + Sign Up activities
 
-Scrums
+Scrums Implementing firebase in order to have an account system for users.
 
 Sprint 2 Demo - video, screenshots and apk
 
