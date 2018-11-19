@@ -1,6 +1,6 @@
 ## App name
 TutorFinder
-##Logo
+## Logo
 https://cdn.discordapp.com/attachments/501495951568011275/509419528065908746/pencilbook3.png
 ## Team 
 
