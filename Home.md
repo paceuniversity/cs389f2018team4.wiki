@@ -3,13 +3,17 @@ TutorFinder
 ## Logo
 https://cdn.discordapp.com/attachments/501495951568011275/509419528065908746/pencilbook3.png
 ## Team 
-
+Joseph Pace
+Yuriy Belz
+Anthony Cereola
+Jeana Cosenza
 List of team members, emails and pictures
 
 ## Short description of the app
 Able to search and find tutors near you able to tutor you on a certain subject
 
 ## Idea Proposal
+App that allows you to look for tutors within a certain area(near you).
 
 ## Calendar
 
@@ -20,6 +24,11 @@ Able to search and find tutors near you able to tutor you on a certain subject
 ## Architecture & Design
 
 ## Content of the App
+Log In
+Sign Up 
+Search
+Profile
+
 
 ## Sprint 1 
 
