@@ -4,15 +4,15 @@ TutorFinder
 https://cdn.discordapp.com/attachments/501495951568011275/509419528065908746/pencilbook3.png
 ## Team 
 
-Joseph Pace,
-Yuriy Belz,
+Joseph Pace, jp47058p@pace.edu
+Yuriy Belz, yb22277p@pace.edu
 Anthony Cereola,
-Jeana Cosenza,
+Jeana Cosenza, jc94292p@pace.edu
 List of team members, emails and pictures
 
 ## Short description of the app
 
-Able to search and find tutors near you able to tutor you on a certain subject
+Able to search and find tutors near you that are able to tutor you on a certain subject. Search for tutors with specific specialties based on topic knowledge.(what they can confidently tutor).
 
 ## Idea Proposal
 App that allows you to look for tutors within a certain area(near you).
@@ -22,6 +22,14 @@ App that allows you to look for tutors within a certain area(near you).
 [The calendar for the project is here.]()
 
 ## Product Backlog
+-Activity Log
+-Login Activity
+-Sign Up Activity
+-Connecting to Google Firebase
+-Home Page Activity
+-Profile Activity
+-Reset Password
+-Update Profile
 
 ## Architecture & Design
 
