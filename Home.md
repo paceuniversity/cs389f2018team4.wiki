@@ -1,5 +1,5 @@
 ## App name
-TutorFinder
+**TutorFinder**
 ## Logo
 https://cdn.discordapp.com/attachments/501495951568011275/509419528065908746/pencilbook3.png
 ## Team 
@@ -32,6 +32,8 @@ App that allows you to look for tutors within a certain area(near you).
 -Update Profile
 
 ## Architecture & Design
+
+When designing this app we used agile methods because as the app went further into development we realized we needed to add and implement different activities or ideas.
 
 ## Content of the App
 Log In,
@@ -93,3 +95,5 @@ Sprint 3 Retrospective: Profile Activity crashes when trying to start.
 ## Final Presentation
 
 ## Final Video
+
+***
