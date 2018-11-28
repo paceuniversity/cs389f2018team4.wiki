@@ -54,7 +54,7 @@ Sprint 1 Retrospective
 
 Sprint 2 Goal : Log In + Sign Up activities
 
-Scrums Implementing firebase in order to have an account system for users.
+Scrums: Implementing firebase in order to have an account system for users.
 
 Sprint 2 Demo - video, screenshots and apk
 
@@ -62,13 +62,13 @@ Sprint 2 Retrospective
 
 ## Sprint 3 
 
-Sprint 3 Goal Profile Activity
+Sprint 3 Goal: Profile Activity
 
-Scrums Having the profile activity being able to take and/or store data in the Firebase.
+Scrums: Having the profile activity being able to take and/or store data in the Firebase.
 
 Sprint 3 Demo - video, screenshots and apk
 
-Sprint 3 Retrospective Profile Activity crashes when trying to start.
+Sprint 3 Retrospective: Profile Activity crashes when trying to start.
 
 ## Testing by other teams
 
@@ -76,8 +76,14 @@ Sprint 3 Retrospective Profile Activity crashes when trying to start.
 
 ## Process Reflection
 
+-Need to focus on communication
+-Set stricter time management goals
+
 
 ## Communications Tools
+
+-Discord
+-Group Messaging
 
 ## Tools
 
