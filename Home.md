@@ -5,9 +5,9 @@ https://cdn.discordapp.com/attachments/501495951568011275/509419528065908746/pen
 ## Team 
 
 Joseph Pace, jp47058p@pace.edu
-Yuriy Belz, yb22277p@pace.edu
-Anthony Cereola, ac67034p@pace.edu
-Jeana Cosenza, jc94292p@pace.edu
+Yuriy Belz, yb22277p@pace.edu, https://cdn.discordapp.com/attachments/501495951568011275/517383985601708052/20181128_111628.jpg
+Anthony Cereola, ac67034p@pace.edu, https://cdn.discordapp.com/attachments/501495951568011275/517397268568080384/image0.jpg
+Jeana Cosenza, jc94292p@pace.edu, https://cdn.discordapp.com/attachments/501495951568011275/516734148405231639/Jeana.jpg
 List of team members, emails and pictures
 
 ## Short description of the app
