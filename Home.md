@@ -46,9 +46,9 @@ Spring 1 Goal: Description/Layout of Activities
 
 Scrums: Activity Log 
 
-Sprint 1 Demo - video, screenshots and apk
+Sprint 1 Demo: https://cdn.discordapp.com/attachments/452166285749649431/517414632571535370/ActivityLog.PNG
 
-Sprint 1 Retrospective
+Sprint 1 Retrospective: Analyze all needed attributes of each activity
 
 ## Sprint 2 
 
@@ -56,9 +56,9 @@ Sprint 2 Goal : Log In + Sign Up activities
 
 Scrums: Implementing firebase in order to have an account system for users.
 
-Sprint 2 Demo - video, screenshots and apk
+Sprint 2 Demo: https://cdn.discordapp.com/attachments/452166285749649431/517414500563943430/NewLogin.PNG , https://cdn.discordapp.com/attachments/452166285749649431/517414503999078410/NewSignup.PNG
 
-Sprint 2 Retrospective
+Sprint 2 Retrospective: Planning which sign in method to use with Firebase
 
 ## Sprint 3 
 
@@ -66,7 +66,7 @@ Sprint 3 Goal: Profile Activity
 
 Scrums: Having the profile activity being able to take and/or store data in the Firebase.
 
-Sprint 3 Demo - video, screenshots and apk
+Sprint 3 Demo: https://cdn.discordapp.com/attachments/452166285749649431/517414506062807062/Profile.PNG
 
 Sprint 3 Retrospective: Profile Activity crashes when trying to start.
 
