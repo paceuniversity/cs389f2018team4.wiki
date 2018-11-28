@@ -6,7 +6,7 @@ https://cdn.discordapp.com/attachments/501495951568011275/509419528065908746/pen
 
 Joseph Pace, jp47058p@pace.edu
 Yuriy Belz, yb22277p@pace.edu
-Anthony Cereola,
+Anthony Cereola, ac67034p@pace.edu
 Jeana Cosenza, jc94292p@pace.edu
 List of team members, emails and pictures
 
@@ -62,13 +62,13 @@ Sprint 2 Retrospective
 
 ## Sprint 3 
 
-Spring 3 Goal
+Sprint 3 Goal Profile Activity
 
-Scrums
+Scrums Having the profile activity being able to take and/or store data in the Firebase.
 
 Sprint 3 Demo - video, screenshots and apk
 
-Sprint 3 Retrospective
+Sprint 3 Retrospective Profile Activity crashes when trying to start.
 
 ## Testing by other teams
 
@@ -76,9 +76,13 @@ Sprint 3 Retrospective
 
 ## Process Reflection
 
+
 ## Communications Tools
 
 ## Tools
+
+-Android Studio
+-Google Firebase
 
 ## Final Presentation
 
