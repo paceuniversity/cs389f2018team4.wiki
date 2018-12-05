@@ -78,6 +78,9 @@ Scrums: Having the profile activity being able to take and/or store data in the 
 
 Sprint 3 Demo: https://cdn.discordapp.com/attachments/452166285749649431/517414506062807062/Profile.PNG
 
+https://drive.google.com/file/d/1xxdkyRdq2-yc8KapQ6UI6iGUr6mXkL7j/view?usp=sharing_eil&ts=5c083630  
+https://drive.google.com/file/d/1-B9Nro-D9MGztAUqf_HKECW2nSxn1usC/view?usp=sharing_eil&ts=5c083630
+
 Sprint 3 Retrospective: Profile Activity crashes when trying to start.
 
 ## Testing by other teams
