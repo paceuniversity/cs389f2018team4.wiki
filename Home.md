@@ -1,7 +1,11 @@
 ## App name
+
 **TutorFinder**
+
 ## Logo
+
 https://cdn.discordapp.com/attachments/501495951568011275/509419528065908746/pencilbook3.png
+
 ## Team 
 
 Joseph Pace, jp47058p@pace.edu, https://cdn.discordapp.com/attachments/452166285749649431/517401385390571520/20181128_130110.jpg
@@ -12,10 +16,10 @@ Jeana Cosenza, jc94292p@pace.edu, https://cdn.discordapp.com/attachments/5014959
 
 ## Short description of the app
 
-Able to search and find tutors near you that are able to tutor you on a certain subject. Search for tutors with specific specialties based on topic knowledge.(what they can confidently tutor).
+Able to view a list tutors that have signed up for the app and that are able to tutor you on a certain subject. Search for tutors with specific specialties based on topic knowledge.(what they can confidently tutor).
 
 ## Idea Proposal
-App that allows you to look for tutors within a certain area(near you).
+App that allows you to look for tutors that have signed up for the tutor finder app. You can then view a list of tutors and see their specific skills(what subject they can tutor in) as well as get their contact information in order to contact them to receive tutoring.
 
 ## Calendar
 
@@ -28,6 +32,7 @@ App that allows you to look for tutors within a certain area(near you).
 -Connecting to Google Firebase
 -Home Page Activity
 -Profile Activity
+-View Tutors Activity
 -Reset Password
 -Update Profile
 
@@ -36,10 +41,13 @@ App that allows you to look for tutors within a certain area(near you).
 When designing this app we used agile methods because as the app went further into development we realized we needed to add and implement different activities or ideas.
 
 ## Content of the App
+
 Log In,
 Sign Up, 
-Search,
+View Tutors,
 Profile,
+Edit Profile,
+Change Password
 
 
 ## Sprint 1 
@@ -91,6 +99,7 @@ Sprint 3 Retrospective: Profile Activity crashes when trying to start.
 
 -Android Studio
 -Google Firebase
+-RealTime Database
 
 ## Final Presentation
 
